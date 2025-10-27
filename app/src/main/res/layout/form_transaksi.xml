@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:padding="16dp">
+
+    <EditText
+        android:id="@+id/inputKeterangan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/labelKeterangan"
+        android:layout_marginTop="0dp"
+        android:hint="Misal: Beli Kopi"
+        android:inputType="text" />
+
+    <Button
+        android:id="@+id/tombolSimpan"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputJumlah"
+        android:layout_marginTop="20dp"
+        android:text="Simpan" />
+
+    <EditText
+        android:id="@+id/inputJumlah"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/labelJumlah"
+        android:layout_marginTop="0dp"
+        android:hint="Misal: 25000"
+        android:inputType="number" />
+
+    <TextView
+        android:id="@+id/labelKeterangan"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentLeft="true"
+        android:layout_alignParentTop="true"
+        android:layout_marginLeft="16dp"
+        android:layout_marginTop="444dp"
+        android:text="Keterangan:" />
+
+    <TextView
+        android:id="@+id/labelJumlah"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_below="@id/inputKeterangan"
+        android:layout_marginTop="21dp"
+        android:text="Jumlah (Rp):" />
+
+</RelativeLayout>
